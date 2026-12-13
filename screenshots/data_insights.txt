@@ -1,0 +1,23 @@
+SURVIVAL RATE BY GENDER
+Sex
+female    74.203822
+male      18.890815
+
+SURVIVAL RATE BY CLASS
+Pclass
+1    62.962963
+2    47.282609
+3    24.236253
+
+SURVIVAL RATE BY AGE GROUP
+AgeGroup
+Child          57.971014
+Teenager       42.857143
+Young Adult    35.327103
+Adult          40.000000
+Senior         22.727273
+
+AVERAGE FARE BY SURVIVAL STATUS
+Survived
+0    22.117887
+1    48.395408
